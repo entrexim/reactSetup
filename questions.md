@@ -1,0 +1,1 @@
+1. the routes are already defined in the navbar in App.jsx and also working fine but the problme is how do we link them to actual clickable buttons or navbar list item links???

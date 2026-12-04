@@ -15,12 +15,14 @@ import Dashboard from "./components/Dashboard.jsx"
 
 
 function App() {
+  const name ='rammo'
+  const designation = 'madem'
 
   return (
     <Routes>
 
       <Route path="/" element={<Home/>}></Route>
-      <Route path="/login" element={<Login />}></Route>
+      <Route path="/login" element={<Login username={name} designation={designation}/>}></Route>
       <Route path="/signup" element={<Signup />}></Route>
       <Route path="/Dashboard" element={<Dashboard/>}></Route>
       <Route path="/courses" element={<Courses/>}></Route>
@@ -31,7 +33,7 @@ function App() {
       <Route path="/counter" element={<Counter />}></Route>
 
     </Routes>
-    
+       
 
      
 

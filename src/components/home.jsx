@@ -1,5 +1,6 @@
 import React from 'react'
 import Navbar from './navbar.jsx'
+import Footer from './footer.jsx'
 
 function home() {
   return (
@@ -7,10 +8,11 @@ function home() {
       <Navbar/>
       <div className='h-40 bg-amber-300'>
         <h1 className='text-9xl '>home</h1>
-        <Link to="/products/car">Cars</Link> |{" "}
-        <Link to="/products/bike">Bikes</Link>
+        
 
       </div>
+      <Footer/>
+     
 
 
 

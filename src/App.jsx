@@ -11,7 +11,9 @@ import Experience from "./components/experience.jsx"
 import Bakloli from "./components/bakloli.jsx"
 import Counter from "./components/counter.jsx"
 import Dashboard from "./components/Dashboard.jsx"
-
+import UseEffect_practice from "./components/useEffect_practice.jsx"
+import Propdrilling from "./components/propDriling.jsx"
+import ContextAPI from "./components/contextAPI.jsx"
 
 
 function App() {
@@ -31,6 +33,10 @@ function App() {
       <Route path="/bakloli" element={<Bakloli />}></Route>
       <Route path="/products" element={<Products />}></Route>
       <Route path="/counter" element={<Counter />}></Route>
+      <Route path="/useeffect_practice" element={<UseEffect_practice />}></Route>
+      <Route path="/propdrilling" element={<Propdrilling/>}></Route>
+      <Route path="/contextapi" element={<ContextAPI />}></Route>
+      
 
     </Routes>
        
